@@ -1,0 +1,11 @@
+{
+ "name": "frostlynxu",
+ "website": "https://frostlynxu-collab.github.io/",
+ "description": "frostlynxu ($FROSTLY) is a meme jetton on TON (TEP-74), fixed supply 700,000,000, minting disabled. Small liquidity pool on DeDust.",
+ "explorer": "https://tonviewer.com/EQCsxqkemQ8J3_YepU5tkyezNPDfW3yHHSBtAATusHu46fv-",
+ "type": "JETTON",
+ "symbol": "frostly",
+ "decimals": 9,
+ "status": "active",
+ "id": "EQCsxqkemQ8J3_YepU5tkyezNPDfW3yHHSBtAATusHu46fv-"
+}
